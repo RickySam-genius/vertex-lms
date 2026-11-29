@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { HeaderAuth } from "@/components/header-auth";
 import { HeroSearch } from "@/components/home/hero-search";
 import {
-  BellIcon,
   ClockIcon,
   LevelBarsIcon,
   ModulesIcon,
@@ -142,19 +142,7 @@ export default function HomePage() {
           </div>
 
           <div className="flex items-center gap-4">
-            <button
-              type="button"
-              aria-label="Notifications"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-neutral-900"
-            >
-              <BellIcon className="h-[18px] w-[18px]" />
-            </button>
-            <div
-              aria-label="User profile"
-              className="flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-neutral-200 bg-neutral-900 text-xs font-semibold text-white"
-            >
-              AL
-            </div>
+            <HeaderAuth />
           </div>
         </div>
       </header>
