@@ -72,6 +72,10 @@ export const lessonType = defineType({
             { title: 'H3', value: 'h3' },
             { title: 'Quote', value: 'blockquote' },
           ],
+          lists: [
+            { title: 'Bullet', value: 'bullet' },
+            { title: 'Numbered', value: 'number' },
+          ],
           marks: {
             decorators: [
               { title: 'Strong', value: 'strong' },
@@ -91,20 +95,6 @@ export const lessonType = defineType({
                   },
                 ],
               },
-            ],
-          },
-        },
-        {
-          type: 'code',
-          options: {
-            language: 'javascript',
-            languageAlternatives: [
-              { title: 'JavaScript', value: 'javascript' },
-              { title: 'TypeScript', value: 'typescript' },
-              { title: 'JSX', value: 'jsx' },
-              { title: 'HTML', value: 'html' },
-              { title: 'CSS', value: 'css' },
-              { title: 'JSON', value: 'json' },
             ],
           },
         },
